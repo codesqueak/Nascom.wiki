@@ -17,8 +17,8 @@ Configuration of the card is as follows
 | StartAddress | Location of memory | Defaults to 1000 |
 | Size | Memory size | 16K or 32K/ Defaults to 32K  |
 | ROMEnabled | Allow EPROMS | Yes |
-| ROM |  |  |
-| ROMAddress |  |  |
+| ROMAddress | Location of memory devices | Default to D000 |
+| ROM | File location of ROM. Held as .nas file | Yes |
 
 
 
@@ -34,8 +34,7 @@ Configuration of the card is as follows
       "Size": "32K",
       "ROMEnabled": "true",
       "ROM": "resources/hexdumpImages/ROM/system/NAS_DOS_14.nas",
-      "ROMAddress": "D000",
-      "EPROMType": "2708"
+      "ROMAddress": "D000"
     }
   }
 ```
