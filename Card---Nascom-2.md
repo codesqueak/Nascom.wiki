@@ -4,13 +4,13 @@ Configuration of the card is as follows
 
 # Mandatory Items
 
-    "name": "Nascom 2"
-    "clazz": "com.codingrodent.emulator.cards.nascom2cpu.Nascom2CPUCard" -- Standard class
-    "order": "0" -- This must always be the lowest number on any card
+| Property Name  | Value | Comment |
+| -------------- | ----- |------------ |
+| name | Nascom 2 | Name for use in logging and UI |
+| clazz | com.codingrodent.emulator.cards.nascom2cpu.Nascom2CPUCard |Standard inbuilt class |
+| order | 0 | This must always be the lowest number on any card |
 
 # Properties
-
-
 
 | Property Name  | Value | Mandatory ? |
 | -------------- | ----- |------------ |
@@ -26,9 +26,6 @@ Configuration of the card is as follows
 | BankBEnabled | Bank B memory available for use | Yes |
 | BankBAddress | Location of Bank B memory devices | Default to D000 |
 | BankBType | Memory type, 2708 / 2716 / 4118 / 6116  | Yes, if enabled |
-
-
-
 
 
 # Example
