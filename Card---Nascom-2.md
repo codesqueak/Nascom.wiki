@@ -14,8 +14,8 @@ Configuration of the card is as follows
 
 | Property Name  | Value | Mandatory ? |
 | -------------- | ----- |------------ |
-| VideoROM | File location of character ROM. Held as 2K .nas file| Yes |
-| OperatingSystem | File location of O/S ROM. Held as 2K .nas file| Yes |
+| VideoROM | File location of character ROM. Held as 2K .nas file | Yes |
+| OperatingSystem | File location of O/S ROM. Held as 2K .nas file | Yes |
 | 8KROM | File location of onboad Basic. Held as 8K .nas file| No |
 | VideoRAMAddress | Location of 1K video RAM | No. Default sto 0800 |
 | ScratchpadAddress | Location of 1K scratchpad RAM |No. Defaults to 0C00 |
@@ -23,10 +23,11 @@ Configuration of the card is as follows
 | BankAEnabled | Bank A memory available for use | Yes |
 | BankAAddress | Location of Bank A memory devices | Default to C000 |
 | BankAType | Memory type, 2708 / 2716 / 4118 / 6116  | Yes, if enabled |
+| BankAFile| File location of ROM. Held as .nas file | No |
 | BankBEnabled | Bank B memory available for use | Yes |
 | BankBAddress | Location of Bank B memory devices | Default to D000 |
 | BankBType | Memory type, 2708 / 2716 / 4118 / 6116  | Yes, if enabled |
-
+| BankBFile| File location of ROM. Held as .nas file | No |
 
 # Example
 
