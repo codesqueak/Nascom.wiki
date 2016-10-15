@@ -27,9 +27,10 @@ Dump images require all disk geomtry information to be suplied so that the image
 
 This is repeated for Dump1, Dump2 and Dump3.
 
-Anadisk and Dump loaders may be mixed.  Only drives required to be laoded need be specified.
-
 # Example
+
+Anadisk and Dump loaders may be mixed.  Only drives required to be loaded need be specified.
+
 
 ```
   {
